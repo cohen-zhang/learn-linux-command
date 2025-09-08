@@ -1,0 +1,262 @@
+{
+  "categories": {
+    "file-management": {
+      "name": "文件管理",
+      "description": "文件和目录的基本操作命令",
+      "commands": {
+        "ls": {
+          "name": "ls",
+          "description": "列出目录内容",
+          "difficulty": "beginner",
+          "tags": ["list", "directory", "files"]
+        },
+        "cd": {
+          "name": "cd",
+          "description": "切换目录",
+          "difficulty": "beginner",
+          "tags": ["navigation", "directory"]
+        },
+        "pwd": {
+          "name": "pwd",
+          "description": "显示当前工作目录",
+          "difficulty": "beginner",
+          "tags": ["directory", "path"]
+        },
+        "mkdir": {
+          "name": "mkdir",
+          "description": "创建目录",
+          "difficulty": "beginner",
+          "tags": ["directory", "create"]
+        },
+        "cp": {
+          "name": "cp",
+          "description": "复制文件和目录",
+          "difficulty": "beginner",
+          "tags": ["copy", "files", "backup"]
+        },
+        "mv": {
+          "name": "mv",
+          "description": "移动/重命名文件",
+          "difficulty": "beginner",
+          "tags": ["move", "rename"]
+        },
+        "rm": {
+          "name": "rm",
+          "description": "删除文件和目录",
+          "difficulty": "beginner",
+          "tags": ["delete", "remove", "dangerous"]
+        },
+        "touch": {
+          "name": "touch",
+          "description": "创建空文件或更新时间戳",
+          "difficulty": "beginner",
+          "tags": ["create", "timestamp"]
+        },
+        "find": {
+          "name": "find",
+          "description": "查找文件和目录",
+          "difficulty": "intermediate",
+          "tags": ["search", "locate", "advanced"]
+        },
+        "locate": {
+          "name": "locate",
+          "description": "快速查找文件",
+          "difficulty": "beginner",
+          "tags": ["search", "database"]
+        }
+      }
+    },
+    "text-processing": {
+      "name": "文本处理",
+      "description": "文本查看、编辑和处理工具",
+      "commands": {
+        "cat": {
+          "name": "cat",
+          "description": "连接文件并打印到标准输出",
+          "difficulty": "beginner",
+          "tags": ["view", "concatenate"]
+        },
+        "grep": {
+          "name": "grep",
+          "description": "文本搜索工具",
+          "difficulty": "beginner",
+          "tags": ["search", "regex", "filter"]
+        },
+        "sed": {
+          "name": "sed",
+          "description": "流编辑器",
+          "difficulty": "intermediate",
+          "tags": ["edit", "replace", "regex"]
+        },
+        "awk": {
+          "name": "awk",
+          "description": "文本处理工具",
+          "difficulty": "intermediate",
+          "tags": ["process", "fields", "reports"]
+        },
+        "vim": {
+          "name": "vim",
+          "description": "功能强大的文本编辑器",
+          "difficulty": "intermediate",
+          "tags": ["editor", "text", "mode", "advanced"]
+        }
+      }
+    },
+    "system-admin": {
+      "name": "系统管理",
+      "description": "系统监控和管理工具",
+      "commands": {
+        "ps": {
+          "name": "ps",
+          "description": "显示进程状态",
+          "difficulty": "beginner",
+          "tags": ["process", "monitor", "system"]
+        },
+        "top": {
+          "name": "top",
+          "description": "实时显示系统进程信息",
+          "difficulty": "beginner",
+          "tags": ["monitor", "realtime", "performance"]
+        },
+        "df": {
+          "name": "df",
+          "description": "显示磁盘空间使用情况",
+          "difficulty": "beginner",
+          "tags": ["disk", "storage", "filesystem"]
+        },
+        "du": {
+          "name": "du",
+          "description": "显示目录磁盘使用情况",
+          "difficulty": "beginner",
+          "tags": ["disk", "size", "directory"]
+        }
+      }
+    },
+    "network": {
+      "name": "网络工具",
+      "description": "网络连接和诊断工具",
+      "commands": {
+        "ping": {
+          "name": "ping",
+          "description": "测试网络连接",
+          "difficulty": "beginner",
+          "tags": ["network", "connectivity", "diagnostic"]
+        },
+        "curl": {
+          "name": "curl",
+          "description": "传输数据的工具",
+          "difficulty": "intermediate",
+          "tags": ["http", "api", "download"]
+        },
+        "ifconfig": {
+          "name": "ifconfig",
+          "description": "配置网络接口",
+          "difficulty": "intermediate",
+          "tags": ["network", "interface", "configuration"]
+        }
+      }
+    },
+    "process": {
+      "name": "进程管理",
+      "description": "进程控制和管理工具",
+      "commands": {
+        "kill": {
+          "name": "kill",
+          "description": "发送信号到进程",
+          "difficulty": "beginner",
+          "tags": ["process", "signal", "terminate"]
+        },
+        "nice": {
+          "name": "nice",
+          "description": "运行程序并设置优先级",
+          "difficulty": "intermediate",
+          "tags": ["priority", "scheduling", "performance"]
+        }
+      }
+    },
+    "permission": {
+      "name": "权限管理",
+      "description": "文件权限和所有者管理",
+      "commands": {
+        "chmod": {
+          "name": "chmod",
+          "description": "更改文件权限",
+          "difficulty": "beginner",
+          "tags": ["permission", "security", "access"]
+        },
+        "chown": {
+          "name": "chown",
+          "description": "更改文件所有者",
+          "difficulty": "beginner",
+          "tags": ["ownership", "user", "group"]
+        }
+      }
+    },
+    "package": {
+      "name": "包管理",
+      "description": "软件包安装和管理工具",
+      "commands": {
+        "apt": {
+          "name": "apt",
+          "description": "Debian/Ubuntu 包管理工具",
+          "difficulty": "beginner",
+          "tags": ["package", "install", "update"]
+        }
+      }
+    },
+    "disk": {
+      "name": "磁盘管理",
+      "description": "磁盘分区和存储管理",
+      "commands": {
+        "fdisk": {
+          "name": "fdisk",
+          "description": "磁盘分区工具",
+          "difficulty": "intermediate",
+          "tags": ["partition", "disk", "storage"]
+        }
+      }
+    },
+    "compression": {
+      "name": "压缩归档",
+      "description": "文件压缩和归档工具",
+      "commands": {
+        "tar": {
+          "name": "tar",
+          "description": "归档工具",
+          "difficulty": "beginner",
+          "tags": ["archive", "compress", "backup"]
+        }
+      }
+    },
+    "search": {
+      "name": "搜索查找",
+      "description": "文件和内容搜索工具",
+      "commands": {
+        "which": {
+          "name": "which",
+          "description": "显示命令位置",
+          "difficulty": "beginner",
+          "tags": ["path", "location", "command"]
+        }
+      }
+    },
+    "utils": {
+      "name": "实用工具",
+      "description": "其他实用工具和命令",
+      "commands": {
+        "alias": {
+          "name": "alias",
+          "description": "创建命令别名",
+          "difficulty": "beginner",
+          "tags": ["shell", "shortcut", "efficiency"]
+        }
+      }
+    }
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "last_updated": "2024-01-01",
+    "total_commands": 30,
+    "total_categories": 11
+  }
+}
